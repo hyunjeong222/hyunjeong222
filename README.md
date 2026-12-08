@@ -25,4 +25,4 @@ Java · Spring Boot 기반으로 API를 만들고, 요청이 겹치거나 실패
 
 #### 📧 연락처
 - 이메일: [hyenj629@naver.com](mailto:hyenj629@naver.com)
-- 이력서와 포트폴리오가 필요하시다면 연락 주세요. ☺️
+- 이력서와 포트폴리오가 필요하시다면 연락 주세요. 😊
