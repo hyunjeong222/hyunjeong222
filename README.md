@@ -1,148 +1,26 @@
-<div align='center'>
+### 안녕하세요, 정현정입니다 👋
 
-<!-- Header color=gradient -->
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Agbalumo&size=30&pause=2000&color=25292e&random=false&width=550&lines=Hello+World!+My+name+is+HyunJeong%F0%9F%91%8B%F0%9F%8F%BB)](https://git.io/typing-svg)
+데이터 정합성을 지키는 **백엔드 개발자**입니다. Java · Spring Boot 기반으로 API를 만들고, 요청이 겹치거나 실패하는 상황을 직접 재현하며 완성도를 높여갑니다.
 
-<!--
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&duration=4000&pause=1000&color=000000&center=true&vCenter=true&width=435&lines=%F0%9F%91%8B+Welcome+to+my+GitHub+profile!" />
-  </a>
-</p>
--->
+#### 👩‍💻 하는 일
+- 백엔드 API 개발 (Spring Boot)
+- 부하테스트(k6)·모니터링(Grafana)으로 처리 한계 측정과 병목 개선
+- 이벤트 스토밍·설계 문서(ADR)·코드 리뷰 기반 협업
+- AI 도구를 활용한 개발 흐름 구축 (Claude Code)
 
-<!-- Content -->
-<div align=center>
-  <b>⭐ About Me ⭐</b>
-  
-  <br>
-  <br>
+#### 🛠️ 기술 스택
+| 분야 | 기술 |
+|:--|:--|
+| **Backend** | ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=hibernate&logoColor=white) ![Querydsl](https://img.shields.io/badge/Querydsl-0769AD?style=flat-square) ![Spring Modulith](https://img.shields.io/badge/Spring_Modulith-6DB33F?style=flat-square&logo=spring&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square) |
+| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square) ![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white) |
+| **Messaging & Infra** | ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| **Testing** | ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat-square) ![Testcontainers](https://img.shields.io/badge/Testcontainers-291A3F?style=flat-square&logo=testcontainers&logoColor=white) ![ArchUnit](https://img.shields.io/badge/ArchUnit-555555?style=flat-square) |
+| **Monitoring & Load Test** | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white) ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white) |
+| **Tools** | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) |
 
-  <div align=left>
-    <div align=center>
-    👋 안녕하세요! 백엔드 개발자 정현정입니다. <br><br>
-    🔍 <b>구현에 그치지 않고, 기능을 직접 테스트하며 완성도를 높입니다. </b><br>
-      기능이 의도대로 동작하는지 확인하고, 다양한 상황에서의 동작도 살펴봅니다. <br><br>
-    🛠️ <b>문제의 원인을 이해하고 해결하는 과정을 중요하게 생각합니다.</b><br>
-      단순히 문제를 해결하는 데 그치지 않고, 원인을 분석해 같은 문제가 발생하지 않도록 고민합니다. <br><br>
-    📚 <b>배운 내용을 기록하며 지식을 쌓아갑니다. </b><br>
-      새로운 기술과 개념을 직접 찾아 학습하고, 이해한 내용을 정리하며 제 것으로 만듭니다. <br><br>
-    😍 I Like : Cafe, Coffee, Coding, Problem Solving <br>
-    👍🏻 I'm good at : Communication, Troubleshooting
-    </div>
-  </div>
-  
-</div>
+#### 🧩 알고리즘
+<a href="https://solved.ac/guswjd2360/"><img height="120" src="https://mazassumnida.wtf/api/v2/generate_badge?boj=guswjd2360" /></a>
 
-<br>
-<br>
-
-<div align=center>
-  <b>🛠️ Tech Stack 🛠️</b>
-    
-  <br>
-  <br>
-  
-  <div align=center>
-    <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,docker" alt="skills logos" />
-  </div>
-  <div align=center>
-    <img src="https://skillicons.dev/icons?i=react,js,html,css" alt="skills logos" />
-    <!-- ts -->
-  </div>
-  <div align=center>
-    <img src="https://skillicons.dev/icons?i=git,postman,idea" alt="skills logos" />
-  </div>
-  
-  <br>
-    
-  ![SpringBoot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=SpringBoot&logoColor=white)
-  ![SpringSecurity](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=SpringSecurity&logoColor=white)
-  <br>
-  ![SpringDataJpa](https://img.shields.io/badge/spring%20data%20jpa-6DB33F?style=for-the-badge&logo=hibernate&logoColor=white)
-  ![Junit5](https://img.shields.io/badge/junit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-  ![Mockito](https://img.shields.io/badge/Mockito-000000?style=for-the-badge)
-  <br>
-  ![Oracle](https://img.shields.io/badge/oracle-C74634?style=for-the-badge)
-  ![Hibernate](https://img.shields.io/badge/hibernate-59666C?style=for-the-badge)
-  ![Mybatis](https://img.shields.io/badge/Mybatis-fe6602?style=for-the-badge&logo=Fluentd&logoColor=white)
-  <br>
-  ![Github](https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white)
-  ![Swagger](https://img.shields.io/badge/swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=white)
-  ![Notion](https://img.shields.io/badge/notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-  <!--
-  ![Jira](https://img.shields.io/badge/jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-  ![Swagger](https://img.shields.io/badge/swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=white)
-  -->
-</div>
-
-<br>
-<br>
-
-<div align=center>
-  <b>🌱 Developer Profile 🌱</b>
-  
-  <br>
-  <br>
-
-<table align="center" width="100%">
-  <tr>
-    <td align="center" valign="middle" width="55%">
-      <img
-        src="https://github-readme-stats-fast.vercel.app/api?username=hyunjeong222&hide_border=true&rank_icon=github&theme=shadow_green"
-      />
-    </td>
-    <td align="left" valign="top" width="45%">
-      <img
-        src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=hyunjeong222&layout=compact&hide_border=true&theme=shadow_green"
-      />
-    </td>
-  </tr>
-</table>
-</div>
-
-<br>
-<br>
-
-<div align=center>
-  <b>🏆 Tier 🏆</b>
-  
-  <br>
-  <br>
-
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=guswjd2360)](https://solved.ac/guswjd2360/)
-![mazandi profile](http://mazandi.herokuapp.com/api?handle=guswjd2360&theme=warm)
-
-</div>
-
-<br>
-<br>
-
-<div align=center>
-<b>📧 Contact Me 📧</b>
-<br>
-If you contact me, I can provide you with a Resume and Portfolio.
-  
-<br>
-<br>
-
-<div align=center>
-  <a href="https://mail.naver.com/write/ext?srvid=note&to=guswjd2360@naver.com"><img src="https://img.shields.io/badge/Naver%20Mail-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="Naver Mail"/></a>
-</div>
-
-</div>
-
-<br>
-<br>
-<br>
-
-<!-- Footer -->
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
-<!-- &animation=fadeIn&section=footer&text=🥇🥈🥉&fontAlign=70 -->
-
-</div>
-<!-- End -->
-
-<!-- https://github.com/anuraghazra/github-readme-stats -->
-<!-- https://github.com/pranesh-2005/github-readme-stats-fast -->
+#### 📧 연락처
+- 이메일: [hyenj629@naver.com](mailto:hyenj629@naver.com)
+- 이력서와 포트폴리오가 필요하시다면 연락 주세요.
